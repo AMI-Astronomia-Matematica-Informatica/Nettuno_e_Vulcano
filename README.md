@@ -7,7 +7,7 @@ Clicca sui collegamenti sottostanti per visualizzare o scaricare direttamente il
 * **Codice Sorgente:**
   * [`newton_vs_einstein.py`](./src/newton_vs_einstein.py.py) — Simulatore orbitale completo in Python (Versione Italiana).
 
-* **Documentazione Tecnica e Divulgativa (cartella `docs/`):**
+* **Documentazione Tecnica e Divulgativa (cartella `pdf/`):**
   * [**Articolo Divulgativo** (`Nettuno e Vulcano - Articolo Divulgativo.pdf`)](./pdf/Nettuno&20e&20Vulcano&20-&20Articolo&20Divulgativo.pdf) — La storia della scoperta di Nettuno e del fallimento della ricerca di Vulcano.
   * [**Modello Fisico-Matematico** (`Modello Fisico-Matematico Simulatore.pdf`)](./pdf/Modello%20Fisico-Matematico%20-&20newton_vs_einstein.pdf) — Trattazione formale dei metodi matematici usati nella simulazione dell'orbita di Mercurio.
   * [**Analisi Codice** (`Analisi Codice Simulatore.pdf`)](./pdf/Analisi%20Codice%20Python&20-&20newton_vs_einstein.pdf) — Spiegazione dettagliata delle funzioni, variabili e algoritmi implementati.
