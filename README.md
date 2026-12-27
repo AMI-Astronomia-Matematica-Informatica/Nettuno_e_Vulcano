@@ -5,7 +5,7 @@ La scoperta di Nettuno e la ricerca di Vulcano come esempi di successi e limiti 
 Clicca sui collegamenti sottostanti per visualizzare o scaricare direttamente il codice sorgente e i documenti tecnici:
 
 * **Codice Sorgente:**
-  * [`newton_vs_einstein.py`](./src/newton_vs_einstein.py.py) — Simulazione dell'orbita di Mercurio. (Versione Italiana).
+  * [`newton_vs_einstein.py`](./src/newton_vs_einstein.py) — Simulazione dell'orbita di Mercurio. (Versione Italiana).
 
 * **Documentazione Tecnica e Divulgativa (cartella `pdf/`):**
   * [**Articolo Divulgativo** (`Nettuno e Vulcano - Articolo Divulgativo.pdf`)](./pdf/Nettuno%20e%20Vulcano%20-%20Articolo%20Divulgativo.pdf) — La storia della scoperta di Nettuno e del fallimento della ricerca di Vulcano.
